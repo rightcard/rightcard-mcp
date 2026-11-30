@@ -34,6 +34,12 @@ describe("standing caps", () => {
     const r = recommend({ cards: [hb], category: "general", overrides: [], valuation: makeValuation("smart"), now });
     expect(r?.capLimit).toBe("2% on your first $100,000 a year, then 1.2%.");
   });
+  it("Business Altitude Connect: 4x on travel and gas, $150,000 a year, then 1x", () => {
+    const b = card("u_s_bank_u_s_bank_business_altitude_connect_visa_signature",
+      "U.S. Bank Business Altitude Connect", { general: 1, gas: 4, travel: 4, dining: 2 });
+    expect(ask([b], "gas")?.capLimit).toBe("4% on your first $150,000 a year across gas and travel, then 1%.");
+    expect(ask([b], "dining")?.capLimit ?? null).toBeNull();
+  });
   it("Truist Enjoy Cash shares $1,000 a month", () => {
     const t = card("truist_truist_enjoy_cash_credit_card", "Truist Enjoy Cash (3%-2%-1%)", { general: 1, gas: 3, grocery: 2 });
     expect(ask([t], "gas")?.capLimit).toBe("3% on your first $1,000 each month across gas and grocery, then 1%.");

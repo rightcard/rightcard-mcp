@@ -210,6 +210,8 @@ export function standingCaps(cardId: string): StandingCap[] {
       return [{ id: "dining", categories: ["dining"], limit: 2000, period: "quarter", after: 1 }];
     case "u_s_bank_altitude_connect_visa_signature_credit_card": case "usbank_altitude_connect":
       return [{ id: "gas", categories: ["gas"], limit: 1000, period: "quarter", after: 1 }];
+    case "u_s_bank_u_s_bank_business_altitude_connect_visa_signature":
+      return [{ id: "combined", categories: ["travel", "gas"], limit: 150000, period: "calendarYear", after: 1 }];
     case "bofa_customized_cash":
       return [{ id: "combined", categories: ["grocery"], chosen: true, limit: 2500, period: "quarter", after: 1 }];
     case "bank_of_america_bank_of_america_business_advantage_customized_cash_rewards":
