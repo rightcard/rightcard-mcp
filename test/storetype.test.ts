@@ -52,7 +52,7 @@ describe("store-type quarters", () => {
       ({ id, cardId: "discover_it", category, bonusRate: 5, startDate: "2027-01-01", endDate: "2027-03-31",
          requiresActivation: true, label: null, merchant: null });
     const jan = new Date("2027-01-12T12:00:00Z");
-    const o = [q1("j1", "grocery"), q1("j2", "home_improvement"), q1("j3", "department_stores")];
+    const o = [q1("j1", "grocery"), q1("j2", "home improvement"), q1("j3", "department stores")];
     const at = (name: string, type: string | null) =>
       recommend({ cards, category: "general", merchantName: name, overrides: o, valuation: makeValuation("cash"), now: jan, merchantType: type });
     expect(at("Home Depot", "home_improvement")?.cardId).toBe("discover_it");
