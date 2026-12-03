@@ -121,6 +121,9 @@ export interface Override {
 export const STORE_TYPE_CATEGORIES: Record<string, string[]> = {
   entertainment: ["entertainment"],
   utilities: ["telecom", "utility"],
+  // Discover Q1 2027 (discover.com, read Dec 3 2026).
+  home_improvement: ["home_improvement"],
+  department_stores: ["department_store"],
 };
 
 /** The directory store types a category stands for (mirrors

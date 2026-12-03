@@ -47,4 +47,16 @@ describe("store-type quarters", () => {
     expect(r?.capLimit).toBe("5% on your first $1,500 this quarter, then 1%.");
     expect(r?.afterLimit).toBe("After that: Chase Freedom Unlimited, 1.5%.");
   });
+  it("Discover Q1 2027: home improvement and department stores answer the quarter", () => {
+    const q1 = (id: string, category: string): Override =>
+      ({ id, cardId: "discover_it", category, bonusRate: 5, startDate: "2027-01-01", endDate: "2027-03-31",
+         requiresActivation: true, label: null, merchant: null });
+    const jan = new Date("2027-01-12T12:00:00Z");
+    const o = [q1("j1", "grocery"), q1("j2", "home_improvement"), q1("j3", "department_stores")];
+    const at = (name: string, type: string | null) =>
+      recommend({ cards, category: "general", merchantName: name, overrides: o, valuation: makeValuation("cash"), now: jan, merchantType: type });
+    expect(at("Home Depot", "home_improvement")?.cardId).toBe("discover_it");
+    expect(at("Macy's", "department_store")?.cardId).toBe("discover_it");
+    expect(at("T.J. Maxx", "apparel")?.cardId).toBe("cfu");
+  });
 });
