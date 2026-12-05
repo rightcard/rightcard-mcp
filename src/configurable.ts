@@ -16,6 +16,10 @@ export interface ConfigurableCardSpec {
   /** A second pick at a lower rate (TD Cash 2%), saved under "<card id>#2"
    * in the picks map. Mirrors ConfigurableCardSpec.secondTier (Nov 19 2026). */
   secondTier?: { rate: number; eligible: SpendCategory[] };
+  /** Kinds of store a chosen category also pays at, because the bank says so
+   *  (Venmo Groceries includes wholesale clubs). Mirrors
+   *  ConfigurableCardSpec.alsoPaysAt (Dec 5 2026). */
+  alsoPaysAt?: Partial<Record<SpendCategory, string[]>>;
 }
 
 export const secondTierKey = (cardId: string) => cardId + "#2";
@@ -82,6 +86,7 @@ export const CONFIGURABLE_SPECS: ConfigurableCardSpec[] = [
     eligible: ["dining", "grocery", "gas", "travel", "transit"],
     note: "3% back on the category you spend most in each month (2% on your second, 1% everywhere else). Venmo applies the tiers automatically from your actual spending. Set the category you expect to top so RightCard recommends it there. The 2% tier isn't modeled.",
     matchNeedles: ["venmo"], multiCardMax: 1, exactIDs: ["venmo_credit_card"],
+    alsoPaysAt: { grocery: ["warehouse_club"] },
   },
 ];
 
@@ -97,3 +102,15 @@ export function specFor(card: CreditCard): ConfigurableCardSpec | null {
 }
 
 export const isConfigurable = (card: CreditCard) => specFor(card) !== null;
+
+/** The picked category that pays at this kind of store when the store's own
+ *  category isn't picked. Mirrors MerchantYieldEngine.alsoPaysCategory. */
+export function alsoPaysCategory(spec: ConfigurableCardSpec, picks: ReadonlySet<SpendCategory>,
+                                 category: SpendCategory, merchantType: string | null): SpendCategory | null {
+  if (picks.has(category) || !merchantType || !spec.alsoPaysAt) return null;
+  const t = merchantType.toLowerCase();
+  for (const [cat, types] of Object.entries(spec.alsoPaysAt) as [SpendCategory, string[]][]) {
+    if (picks.has(cat) && types.includes(t)) return cat;
+  }
+  return null;
+}

@@ -4,7 +4,7 @@ import {
   type CreditCard, type Override, type SpendCategory,
 } from "./model.js";
 import { merchantMatchesCoBrandBenefit, offerMatches } from "./matching.js";
-import { specFor, secondTierKey, secondTierSpec, type ConfigurableCardSpec } from "./configurable.js";
+import { specFor, secondTierKey, secondTierSpec, alsoPaysCategory, type ConfigurableCardSpec } from "./configurable.js";
 import {
   basisLabel, cashOutCPP, centsPerPoint, earnUnitLabel, effectiveProgram, fmt1, fmtRate, valuesPointsAboveCash,
   withPooling, type RewardProgram, type Valuation,
@@ -245,6 +245,12 @@ function appliedRate(card: CreditCard, category: SpendCategory, subKey: string |
   if (spec && spec.eligible.includes(category) && cardConfigs[card.id]?.has(category) && spec.bonusRate > rate) {
     rate = spec.bonusRate; winningConfig = spec; winningOverride = null;
   }
+  // …or a pick the bank says also covers this kind of store (Venmo
+  // Groceries at warehouse clubs like Costco).
+  if (!winningConfig && spec && alsoPaysCategory(spec, cardConfigs[card.id] ?? new Set(), category, merchantType)
+      && spec.bonusRate > rate) {
+    rate = spec.bonusRate; winningConfig = spec; winningOverride = null;
+  }
   const second = spec ? secondTierSpec(spec) : null;
   if (second && second.eligible.includes(category) && cardConfigs[secondTierKey(card.id)]?.has(category)
       && second.bonusRate > rate) {
@@ -319,14 +325,15 @@ function bestBaseCard(cards: CreditCard[], category: SpendCategory, subKey: stri
 
 function rateContext(card: CreditCard, earn: number, valueCents: number, override: Override | null,
                      configured: ConfigurableCardSpec | null, v: Valuation, category: SpendCategory, now: Date,
-                     chosenCategoryCount: number, storeName: string | null = null): Recommendation {
+                     chosenCategoryCount: number, storeName: string | null = null,
+                     paidVia: SpendCategory | null = null): Recommendation {
   const valueStr = formatPercent(valueCents);
   // "everyday purchases", not "general" — mirrors SpendCategory.inSentence
   // in the app (Oct 8 2026).
   // "online shopping" too: "Rate on online: 2%" read as a typo (Oct 31 2026).
   const cat = category === "general" ? "everyday purchases"
     : category === "online" ? "online shopping" : CATEGORY_DISPLAY[category].toLowerCase();
-  const disp = CATEGORY_DISPLAY[category];
+  const disp = CATEGORY_DISPLAY[paidVia ?? category];
   let reason: string;
   let applePayCaveat: string | null = null;
   const lines: string[] = [];
@@ -341,6 +348,7 @@ function rateContext(card: CreditCard, earn: number, valueCents: number, overrid
     } else {
       lines.push(`${bonusStr} on ${disp} · your chosen category`);
     }
+    if (paidVia) lines.push(`This card's ${disp} bonus also counts at warehouse clubs like Costco.`);
     lines.push(configured.note);
   } else if (override) {
     // A store-type quarter reads like a merchant one: "at AMC Theatres".
@@ -474,7 +482,9 @@ export function recommend(input: RecommendInput): Recommendation | null {
                          merchantName ? (input.merchantType ?? null) : null);
   if (!w) return null;
   const ctx = rateContext(w.card, w.earn, w.valueCents, w.override, w.configured, v, category, now,
-                          cardConfigs[w.card.id]?.size ?? 0, merchantName);
+                          cardConfigs[w.card.id]?.size ?? 0, merchantName,
+                          w.configured ? alsoPaysCategory(w.configured, cardConfigs[w.card.id] ?? new Set(), category,
+                                                          merchantName ? (input.merchantType ?? null) : null) : null);
   ctx.tieNote = w.tieNote;
   // A better card set aside because the register won't take it: say so
   // (mirrors MerchantYieldEngine, Oct 22 2026).
