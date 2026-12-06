@@ -342,14 +342,15 @@ function rateContext(card: CreditCard, earn: number, valueCents: number, overrid
   if (configured) {
     const bonusStr = formatPercent(configured.bonusRate);
     reason = `${card.displayName} is your choose-your-category card. You set ${disp} for ${bonusStr}, the most in your wallet here.`;
-    if (chosenCategoryCount > configured.slots) {
+    if (paidVia) {
+      lines.push(`This card's ${disp} bonus also counts at warehouse clubs like Costco.`);
+    } else if (chosenCategoryCount > configured.slots) {
       reason += ` You hold more than one. Use the copy you set for ${disp}.`;
       lines.push(`${bonusStr} on ${disp} · your chosen category (the ${disp} copy)`);
     } else {
       lines.push(`${bonusStr} on ${disp} · your chosen category`);
     }
-    if (paidVia) lines.push(`This card's ${disp} bonus also counts at warehouse clubs like Costco.`);
-    lines.push(configured.note);
+    if (!paidVia) lines.push(configured.note);
   } else if (override) {
     // A store-type quarter reads like a merchant one: "at AMC Theatres".
     const scope = override.merchant ? `at ${override.merchant}`
