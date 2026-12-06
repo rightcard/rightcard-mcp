@@ -141,6 +141,27 @@ export function storeTypes(o: Override): string[] | null {
   return STORE_TYPE_CATEGORIES[o.category.trim().toLowerCase()] ?? null;
 }
 
+/** Cards whose rewards only spend at one brand (mirrors BrandOnlyRewards in
+ *  the app, Dec 6 2026): counted only at their brand's stores. Each was read
+ *  on the bank's own page; Disney, bp, OnePay, Costco and Sam's Club are left
+ *  out on purpose (see the Swift doc). */
+export type BrandOnly = { brand: string; stores: string[] };
+const AE_ONLY: BrandOnly = { brand: "American Eagle", stores: ["American Eagle", "American Eagle Outfitters", "Aerie"] };
+const BJS_ONLY: BrandOnly = { brand: "BJ's", stores: ["BJ's Wholesale Club", "BJ's"] };
+export const BRAND_ONLY_REWARDS: Record<string, BrandOnly> = {
+  synchrony_american_eagle_real_rewards_visa: AE_ONLY,
+  synchrony_american_eagle_real_rewards_credit_card: AE_ONLY,
+  barclays_gm_rewards_mastercard: { brand: "GM", stores: ["General Motors", "Chevrolet", "GMC", "Buick", "Cadillac"] },
+  capital_one_bj_s_one_mastercard: BJS_ONLY,
+  capital_one_bj_s_one_plus_mastercard: BJS_ONLY,
+  imprint_shell_performance_elite_world_mastercard: { brand: "Shell", stores: ["Shell"] },
+  citi_my_best_buy_visa_card: { brand: "Best Buy", stores: ["Best Buy"] },
+  citi_macy_s_american_express_card: { brand: "Macy's", stores: ["Macy's", "Macy's Backstage"] },
+  citi_l_l_bean_mastercard: { brand: "L.L.Bean", stores: ["L.L.Bean", "L.L.Bean Factory Store"] },
+  citi_wayfair_mastercard: { brand: "Wayfair", stores: ["Wayfair", "Joss & Main", "AllModern", "Birch Lane", "Perigold"] },
+  wells_fargo_one_key_card: { brand: "One Key", stores: ["Expedia", "Expedia.com", "Hotels.com", "VRBO", "Vrbo"] },
+};
+
 /** A card's rotating limit (mirrors RotatingCap in the app): Chase and Discover
  *  $1,500 of combined spend a quarter; Citi Dividend $300 back a year. */
 export type RotatingCap = { kind: "spendPerQuarter" | "cashBackPerYear"; amount: number };

@@ -11438,13 +11438,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Rate on grocery: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for grocery: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -11462,13 +11463,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on travel: 2%"
+          "Rate on travel: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for travel: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for travel: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -11510,13 +11512,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on online shopping: 2%"
+          "Rate on online shopping: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for online shopping: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for online shopping: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -11534,13 +11537,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on drugstores: 2%"
+          "Rate on drugstores: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for drugstores: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for drugstores: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -11558,13 +11562,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on transit: 2%"
+          "Rate on transit: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for transit: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for transit: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -11582,13 +11587,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 2%"
+          "Rate on streaming: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for streaming: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for streaming: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -11606,13 +11612,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on entertainment: 2%"
+          "Rate on entertainment: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for entertainment: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for entertainment: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -11630,13 +11637,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on phone & internet: 2%"
+          "Rate on phone & internet: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for phone & internet: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for phone & internet: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -11654,13 +11662,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on office supplies: 2%"
+          "Rate on office supplies: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for office supplies: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for office supplies: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -11678,13 +11687,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Base rate: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -11726,21 +11736,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on grocery. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "wallet" : 19
     },
@@ -11750,21 +11762,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on travel: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for travel: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on travel. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "wallet" : 19
     },
@@ -11798,21 +11812,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on online shopping: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for online shopping: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on online shopping. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "wallet" : 19
     },
@@ -11822,21 +11838,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on drugstores: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for drugstores: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on drugstores. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "wallet" : 19
     },
@@ -11846,21 +11864,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on transit: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for transit: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on transit. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "wallet" : 19
     },
@@ -11870,21 +11890,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for streaming: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on streaming. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "wallet" : 19
     },
@@ -11894,21 +11916,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on entertainment: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for entertainment: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on entertainment. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "wallet" : 19
     },
@@ -11918,21 +11942,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on phone & internet: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for phone & internet: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on phone & internet. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "wallet" : 19
     },
@@ -11942,21 +11968,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on office supplies: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for office supplies: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on office supplies. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "wallet" : 19
     },
@@ -11966,21 +11994,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on everyday purchases. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "wallet" : 19
     },
@@ -16221,17 +16251,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on travel: 1.5%"
+          "Rate on travel: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for travel: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for travel: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -16269,17 +16300,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on online shopping: 1.5%"
+          "Rate on online shopping: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for online shopping: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for online shopping: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -16293,17 +16325,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on drugstores: 1.5%"
+          "Rate on drugstores: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for drugstores: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for drugstores: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -16317,17 +16350,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on transit: 1.5%"
+          "Rate on transit: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for transit: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for transit: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -16341,17 +16375,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 1.5%"
+          "Rate on streaming: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for streaming: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for streaming: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -16365,17 +16400,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on entertainment: 1.5%"
+          "Rate on entertainment: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for entertainment: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for entertainment: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -16413,17 +16449,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on office supplies: 1.5%"
+          "Rate on office supplies: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for office supplies: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for office supplies: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -16437,17 +16474,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Base rate: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -16511,21 +16549,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on travel: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for travel: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on travel. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "wallet" : 27
     },
@@ -16560,21 +16600,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on online shopping: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for online shopping: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on online shopping. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "wallet" : 27
     },
@@ -16584,21 +16626,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on drugstores: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for drugstores: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on drugstores. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "wallet" : 27
     },
@@ -16608,21 +16652,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on transit: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for transit: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on transit. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "wallet" : 27
     },
@@ -16632,21 +16678,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for streaming: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on streaming. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "wallet" : 27
     },
@@ -16656,21 +16704,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on entertainment: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for entertainment: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on entertainment. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "wallet" : 27
     },
@@ -16705,21 +16755,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on office supplies: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for office supplies: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on office supplies. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "wallet" : 27
     },
@@ -16729,21 +16781,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on everyday purchases. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "wallet" : 27
     },
@@ -55068,13 +55122,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Base rate: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55095,13 +55150,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Base rate: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55122,13 +55178,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Base rate: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55149,13 +55206,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on online shopping: 2%"
+          "Rate on online shopping: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for online shopping: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for online shopping: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55176,13 +55234,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Rate on grocery: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for grocery: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55203,13 +55262,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Rate on grocery: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for grocery: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55230,13 +55290,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 2%"
+          "Rate on streaming: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for streaming: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for streaming: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55257,13 +55318,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on transit: 2%"
+          "Rate on transit: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for transit: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for transit: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55284,13 +55346,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on transit: 2%"
+          "Rate on transit: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for transit: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for transit: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55311,13 +55374,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 2%"
+          "Rate on streaming: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for streaming: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for streaming: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55338,13 +55402,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on drugstores: 2%"
+          "Rate on drugstores: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for drugstores: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for drugstores: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55365,13 +55430,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on drugstores: 2%"
+          "Rate on drugstores: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for drugstores: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for drugstores: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55392,13 +55458,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Base rate: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55473,13 +55540,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 2%"
+          "Rate on streaming: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for streaming: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for streaming: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55500,13 +55568,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on travel: 2%"
+          "Rate on travel: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for travel: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for travel: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55527,13 +55596,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Rate on grocery: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for grocery: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55554,13 +55624,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Rate on grocery: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for grocery: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55581,13 +55652,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Rate on grocery: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for grocery: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55608,13 +55680,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Base rate: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55635,13 +55708,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on travel: 2%"
+          "Rate on travel: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for travel: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for travel: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55662,13 +55736,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on travel: 2%"
+          "Rate on travel: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for travel: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for travel: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55689,13 +55764,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Base rate: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55770,13 +55846,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Base rate: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55797,13 +55874,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Base rate: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55824,13 +55902,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Base rate: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55851,13 +55930,14 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 2%"
+          "Rate on streaming: 1.5x miles → 1.5%",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for streaming: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "United Club Business Card earns the most for streaming: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -55878,21 +55958,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on everyday purchases. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : "in_store",
       "wallet" : 19
@@ -55905,21 +55987,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on everyday purchases. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : "in_store",
       "wallet" : 19
@@ -55932,21 +56016,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on everyday purchases. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : "in_store",
       "wallet" : 19
@@ -55959,21 +56045,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on online shopping: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for online shopping: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on online shopping. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : null,
       "wallet" : 19
@@ -55986,21 +56074,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on grocery. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : "in_store",
       "wallet" : 19
@@ -56013,21 +56103,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on grocery. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : null,
       "wallet" : 19
@@ -56040,21 +56132,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for streaming: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on streaming. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : null,
       "wallet" : 19
@@ -56067,21 +56161,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on transit: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for transit: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on transit. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : null,
       "wallet" : 19
@@ -56094,21 +56190,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on transit: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for transit: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on transit. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : null,
       "wallet" : 19
@@ -56121,21 +56219,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for streaming: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on streaming. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : null,
       "wallet" : 19
@@ -56148,21 +56248,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on drugstores: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for drugstores: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on drugstores. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : null,
       "wallet" : 19
@@ -56175,21 +56277,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on drugstores: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for drugstores: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on drugstores. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : null,
       "wallet" : 19
@@ -56202,21 +56306,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on everyday purchases. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : null,
       "wallet" : 19
@@ -56283,21 +56389,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for streaming: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on streaming. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : null,
       "wallet" : 19
@@ -56310,21 +56418,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on travel: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for travel: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on travel. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : "hotel",
       "wallet" : 19
@@ -56337,21 +56447,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on grocery. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : "in_store",
       "wallet" : 19
@@ -56364,21 +56476,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on grocery. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : "in_store",
       "wallet" : 19
@@ -56391,21 +56505,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on grocery. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : "in_store",
       "wallet" : 19
@@ -56418,21 +56534,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on everyday purchases. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : "in_store",
       "wallet" : 19
@@ -56445,21 +56563,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on travel: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for travel: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on travel. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : "flight",
       "wallet" : 19
@@ -56472,21 +56592,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on travel: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for travel: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on travel. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : "hotel",
       "wallet" : 19
@@ -56499,21 +56621,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on everyday purchases. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : null,
       "wallet" : 19
@@ -56580,21 +56704,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on everyday purchases. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : null,
       "wallet" : 19
@@ -56607,21 +56733,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on everyday purchases. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : null,
       "wallet" : 19
@@ -56634,21 +56762,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for everyday purchases: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on everyday purchases. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : null,
       "wallet" : 19
@@ -56661,21 +56791,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 2%"
+          "Earns 1.5x miles",
+          "Valued at 1.2¢\/pt → 1.8% per $1",
+          "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_plus_mastercard",
-        "loggableRate" : 2,
+        "cardId" : "chase_united_club_business_card",
+        "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "BJ's One+ Mastercard earns the most for streaming: 2% per dollar.",
+        "rateDisplay" : "1.8%",
+        "reason" : "United Club Business Card earns 1.5x miles on streaming. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "United MileagePlus · 1.2¢ travel value",
+        "valueCaption" : "1.5x miles · value per $1",
+        "valueMath" : "1.5x miles × 1.2¢ = 1.8¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.2¢"
       },
       "subKey" : null,
       "wallet" : 19
@@ -68152,17 +68284,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Base rate: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68179,17 +68312,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Base rate: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68206,17 +68340,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Base rate: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68233,17 +68368,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on online shopping: 1.5%"
+          "Rate on online shopping: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for online shopping: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for online shopping: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68314,17 +68450,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 1.5%"
+          "Rate on streaming: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for streaming: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for streaming: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68341,17 +68478,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on transit: 1.5%"
+          "Rate on transit: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for transit: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for transit: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68368,17 +68506,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on transit: 1.5%"
+          "Rate on transit: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for transit: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for transit: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68395,17 +68534,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 1.5%"
+          "Rate on streaming: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for streaming: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for streaming: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68422,17 +68562,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on drugstores: 1.5%"
+          "Rate on drugstores: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for drugstores: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for drugstores: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68449,17 +68590,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on drugstores: 1.5%"
+          "Rate on drugstores: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for drugstores: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for drugstores: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68476,17 +68618,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Base rate: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68557,17 +68700,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 1.5%"
+          "Rate on streaming: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for streaming: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for streaming: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68584,17 +68728,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on travel: 1.5%"
+          "Rate on travel: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for travel: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for travel: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68692,17 +68837,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Base rate: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68719,17 +68865,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on travel: 1.5%"
+          "Rate on travel: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for travel: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for travel: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68746,17 +68893,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on travel: 1.5%"
+          "Rate on travel: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for travel: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for travel: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68773,17 +68921,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Base rate: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68854,17 +69003,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Base rate: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68881,17 +69031,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Base rate: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68908,17 +69059,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Base rate: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68935,17 +69087,18 @@
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 1.5%"
+          "Rate on streaming: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for streaming: 1.5% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for streaming: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -68962,21 +69115,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on everyday purchases. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : "in_store",
       "wallet" : 27
@@ -68989,21 +69144,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on everyday purchases. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : "in_store",
       "wallet" : 27
@@ -69016,21 +69173,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on everyday purchases. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : "in_store",
       "wallet" : 27
@@ -69043,21 +69202,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on online shopping: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for online shopping: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on online shopping. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : null,
       "wallet" : 27
@@ -69126,21 +69287,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for streaming: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on streaming. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : null,
       "wallet" : 27
@@ -69153,21 +69316,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on transit: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for transit: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on transit. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : null,
       "wallet" : 27
@@ -69180,21 +69345,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on transit: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for transit: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on transit. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : null,
       "wallet" : 27
@@ -69207,21 +69374,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for streaming: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on streaming. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : null,
       "wallet" : 27
@@ -69234,21 +69403,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on drugstores: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for drugstores: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on drugstores. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : null,
       "wallet" : 27
@@ -69261,21 +69432,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on drugstores: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for drugstores: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on drugstores. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : null,
       "wallet" : 27
@@ -69288,21 +69461,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on everyday purchases. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : null,
       "wallet" : 27
@@ -69371,21 +69546,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for streaming: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on streaming. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : null,
       "wallet" : 27
@@ -69398,21 +69575,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on travel: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for travel: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on travel. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : "hotel",
       "wallet" : 27
@@ -69509,21 +69688,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on everyday purchases. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : "in_store",
       "wallet" : 27
@@ -69536,21 +69717,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on travel: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for travel: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on travel. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : "flight",
       "wallet" : 27
@@ -69563,21 +69746,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on travel: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for travel: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on travel. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : "hotel",
       "wallet" : 27
@@ -69590,21 +69775,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on everyday purchases. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : null,
       "wallet" : 27
@@ -69673,21 +69860,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on everyday purchases. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : null,
       "wallet" : 27
@@ -69700,21 +69889,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on everyday purchases. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : null,
       "wallet" : 27
@@ -69727,21 +69918,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Base rate: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for everyday purchases: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on everyday purchases. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : null,
       "wallet" : 27
@@ -69754,21 +69947,23 @@
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on streaming: 1.5%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "capital_one_bj_s_one_mastercard",
-        "loggableRate" : 1.5,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "1.5%",
-        "reason" : "BJ's One Mastercard earns the most for streaming: 1.5% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on streaming. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : null,
       "wallet" : 27

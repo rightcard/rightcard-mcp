@@ -2,6 +2,7 @@
 import {
   ALL_CATEGORIES, CATEGORY_DISPLAY, capCovers, categoryStoreTypes, isPermanentMerchantBenefit, multiplier, requiresApplePay, overrideIsActive, rotatingCap, standingCaps, storeTypes,
   type CreditCard, type Override, type SpendCategory,
+  BRAND_ONLY_REWARDS,
 } from "./model.js";
 import { merchantMatchesCoBrandBenefit, offerMatches } from "./matching.js";
 import { specFor, secondTierKey, secondTierSpec, alsoPaysCategory, type ConfigurableCardSpec } from "./configurable.js";
@@ -479,6 +480,22 @@ export function recommend(input: RecommendInput): Recommendation | null {
   const subKey = input.subKey ?? null;
   const merchantName = input.merchantName && input.merchantName.trim() !== "" ? input.merchantName : null;
   const query = merchantName ? merchantName.toLowerCase() : null;
+  // Brand-only rewards (AE, GM, BJ's…) count only at their brand; away from it
+  // another card answers, unless none is left (mirrors MerchantYieldEngine,
+  // Dec 6 2026). The MCP has no per-person switch, so this always applies.
+  const away = cards.filter((c) => {
+    const e = BRAND_ONLY_REWARDS[c.id];
+    if (!e) return false;
+    if (!query) return true;
+    return !e.stores.some((st) => merchantMatchesCoBrandBenefit(st, query));
+  });
+  let setAside: { card: CreditCard; valueCents: number } | null = null;
+  if (away.length > 0 && away.length < cards.length) {
+    const best = bestBaseCard(away, category, subKey, query, overrides, cardConfigs, v, now, strict,
+                              merchantName ? (input.merchantType ?? null) : null);
+    if (best) setAside = { card: best.card, valueCents: best.valueCents };
+    cards = cards.filter((c) => !away.includes(c));
+  }
   const w = bestBaseCard(cards, category, subKey, query, overrides, cardConfigs, v, now, strict,
                          merchantName ? (input.merchantType ?? null) : null);
   if (!w) return null;
@@ -487,6 +504,10 @@ export function recommend(input: RecommendInput): Recommendation | null {
                           w.configured ? alsoPaysCategory(w.configured, cardConfigs[w.card.id] ?? new Set(), category,
                                                           merchantName ? (input.merchantType ?? null) : null) : null);
   ctx.tieNote = w.tieNote;
+  if (setAside && setAside.valueCents > w.valueCents + 0.0001) {
+    const e = BRAND_ONLY_REWARDS[setAside.card.id];
+    ctx.breakdownLines.push(`${setAside.card.displayName} earns ${formatPercent(setAside.valueCents)} here in ${e.brand} rewards. RightCard counts those only at ${e.brand}. You can change that on the card's page.`);
+  }
   // A better card set aside because the register won't take it: say so
   // (mirrors MerchantYieldEngine, Oct 22 2026).
   if (merchantName && refusedAtRegister.length > 0) {
