@@ -89723,11 +89723,11 @@
     {
       "ids" : [
         "walmart",
-        "smartstyle",
         "walmart_family_mobile",
         "walmart_marketplace",
         "walmart_neighborhood_market",
-        "walmart_pharmacy"
+        "walmart_pharmacy",
+        "smartstyle"
       ],
       "query" : "walmart"
     },
@@ -89896,8 +89896,8 @@
     {
       "ids" : [
         "at_t",
-        "at_t_tv",
         "attilio_restaurant_pizzeria",
+        "at_t_tv",
         "coming_attractions_theatres"
       ],
       "query" : "att"
@@ -90025,12 +90025,12 @@
     },
     {
       "ids" : [
-        "smartstyle",
-        "the_walking_company",
-        "the_walrus_kitchen_and_public_house",
+        "walk_on_s_sports_bistreaux",
+        "walt_disney_world",
+        "wally_s_wine_spirits",
+        "walker_edison",
         "waldorf_astoria",
-        "walgreens",
-        "walk_on_s_sports_bistreaux"
+        "walmart"
       ],
       "query" : "wal"
     },

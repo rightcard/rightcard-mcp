@@ -141,6 +141,16 @@ function nameCompare(a: string, b: string): number {
   return a.localeCompare(b, "en", { sensitivity: "accent" });
 }
 
+/** MerchantSearchViewModel.firstWordCoverage: how much of a store's first word a one-word query covers when the query starts it (1 for the whole word, 0 otherwise). */
+export function firstWordCoverage(queryNorm: string, displayName: string): number {
+  if (queryNorm.includes(" ")) return 0;
+  const head = displayName.toLowerCase().split(" ").filter((w) => w.length > 0)[0] ?? "";
+  const first = (head.match(/^[\p{L}\p{N}]*/u) ?? [""])[0];
+  const fl = [...first].length, ql = [...queryNorm].length;
+  if (fl === 0 || !first.startsWith(queryNorm)) return 0;
+  return ql / fl;
+}
+
 /** MerchantSearchViewModel.rankedBrandMatches(query:index:offerKeys:limit:) */
 export function rankedBrandMatches(query: string, index: IndexEntry[], offerKeys: Set<string> = new Set(), limit = 6)
   : { merchant: Merchant; hasOffer: boolean }[] {
@@ -157,7 +167,13 @@ export function rankedBrandMatches(query: string, index: IndexEntry[], offerKeys
     const boost = hasOffer && score >= 70 ? 400 : 0;
     ranked.push([e, score * 2 + specific + boost, hasOffer]);
   }
-  ranked.sort((a, b) => a[1] !== b[1] ? b[1] - a[1] : nameCompare(a[0].merchant.displayName, b[0].merchant.displayName));
+  // Equal scores while one word is being typed: the store whose first word the query covers most leads, then A–Z (mirrors the app's firstWordCoverage, Dec 9 2026).
+  ranked.sort((a, b) => {
+    if (a[1] !== b[1]) return b[1] - a[1];
+    const ca = firstWordCoverage(q, a[0].merchant.displayName), cb = firstWordCoverage(q, b[0].merchant.displayName);
+    if (ca !== cb) return cb - ca;
+    return nameCompare(a[0].merchant.displayName, b[0].merchant.displayName);
+  });
 
   const qKey = q.replace(/ /g, "");
   const glueSuffixes = new Set(["com", "net", "online", "us", "usa", "store", "shop"]);
