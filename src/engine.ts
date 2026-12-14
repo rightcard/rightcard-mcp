@@ -368,7 +368,7 @@ function rateContext(card: CreditCard, earn: number, valueCents: number, overrid
       lines.push(`${valueStr} ${scope} · card benefit`);
     } else {
       const what = override.label ?? `${formatPercent(override.bonusRate)} rotating ${scope} bonus`;
-      reason = `${card.displayName} has a rotating bonus ${scope} active right now: ${valueStr} this quarter, the most in your wallet.`;
+      reason = `${card.displayName} has a rotating bonus ${scope === cat ? `on ${cat}` : scope} active right now: ${valueStr} this quarter, the most in your wallet.`;
       lines.push(`Rotating bonus: ${what}`);
     }
     if (pointsAbove) {
