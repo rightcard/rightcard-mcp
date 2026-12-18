@@ -201,6 +201,28 @@ function portalNote(cards: CreditCard[], recommended: CreditCard): string | null
   return `Booking through ${best.pb.portal}? ${shortName(best.card.displayName)} earns up to ${formatMultiplier(best.pb.rate)} there.`;
 }
 
+// Stores a bank leaves out of a rotating category. Chase's Q4 2026 and Q1
+// 2027 announcements: "grocery stores (excluding Walmart® and Target®)", and
+// the footnote leaves out wholesale clubs, warehouse clubs and discount
+// stores. Discover's Q1 2027 terms: "All purchases made from Walmart or
+// Target are not eligible." Mirrors MerchantYieldEngine.quarterExcludesStore
+// (Dec 17 2026).
+const QUARTER_STORE_EXCLUSIONS: { cards: ReadonlySet<string>; category: string }[] = [
+  { cards: new Set(["chase_freedom", "chase_freedom_flex",
+    "discover_it", "discover_discover_it_student_cash_back", "discover_nhl_credit_card"]), category: "grocery" },
+];
+
+export function quarterExcludesStore(o: Override, merchantQuery: string | null,
+                                     merchantType: string | null): boolean {
+  const cat = o.category.toLowerCase();
+  if (!QUARTER_STORE_EXCLUSIONS.some((x) => x.cards.has(o.cardId) && x.category === cat)) return false;
+  const t = merchantType?.toLowerCase();
+  if (t && ["superstore", "warehouse_club", "discount"].includes(t)) return true;
+  if (!merchantQuery) return false;
+  const first = merchantQuery.toLowerCase().split(/[^\p{L}]+/u).find((w) => w !== "") ?? "";
+  return first === "walmart" || first === "target";
+}
+
 interface Applied { rate: number; override: Override | null; configured: ConfigurableCardSpec | null }
 const NO_CAPS: ReadonlySet<string> = new Set();
 
@@ -232,7 +254,8 @@ function appliedRate(card: CreditCard, category: SpendCategory, subKey: string |
       }
       matches = true;
     } else {
-      matches = o.category.trim().toLowerCase() === category;
+      matches = o.category.trim().toLowerCase() === category
+        && !quarterExcludesStore(o, merchantQuery, merchantType);
     }
     if (matches && o.bonusRate > rate) { rate = o.bonusRate; winningOverride = o; winningConfig = null; }
     else if (matches && o.bonusRate === rate && merchantQuery && o.merchant && winningOverride?.merchant
