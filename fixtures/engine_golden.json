@@ -24539,24 +24539,24 @@
       "wallet" : 0
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 6%"
+          "Base rate: 1%"
         ],
         "cardId" : "amex_blue_cash_preferred",
-        "loggableRate" : 6,
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "6%",
-        "reason" : "American Express Blue Cash Preferred earns the most for grocery: 6% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "American Express Blue Cash Preferred earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "Amex Gold also earns 1% here. Its points can be worth more for travel, so try Points & miles.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -25366,29 +25366,29 @@
       "wallet" : 0
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Earns 4x points",
-          "Valued at 1.8¢\/pt → 7.2% per $1"
+          "Earns 1x points",
+          "Valued at 1.8¢\/pt → 1.8% per $1"
         ],
         "cardId" : "amex_gold",
-        "loggableRate" : 7.2000000000000002,
+        "loggableRate" : 1.8,
         "portalNote" : null,
-        "rateDisplay" : "7.2%",
-        "reason" : "American Express Gold Card earns 4x points on grocery. At 1.8¢ each, that's 7.2% per dollar, the most in your wallet.",
+        "rateDisplay" : "1.8%",
+        "reason" : "American Express Gold Card earns 1x points on everyday purchases. At 1.8¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "Amex Platinum also earns 1.8% here. We picked Amex Gold for its purchase protection.",
         "valuationBasis" : "Amex Membership Rewards · 1.8¢ travel value",
-        "valueCaption" : "4x points · value per $1",
-        "valueMath" : "4x points × 1.8¢ = 7.2¢ per $1",
-        "valueMathShort" : "4x pts × 1.8¢"
+        "valueCaption" : "1x points · value per $1",
+        "valueMath" : "1x points × 1.8¢ = 1.8¢ per $1",
+        "valueMathShort" : "1x pts × 1.8¢"
       },
       "subKey" : "in_store",
       "wallet" : 0
@@ -26183,20 +26183,20 @@
       "wallet" : 1
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 1.5%"
+          "Base rate: 1.5%"
         ],
         "cardId" : "chase_freedom_unlimited",
         "loggableRate" : 1.5,
         "portalNote" : null,
         "rateDisplay" : "1.5%",
-        "reason" : "Chase Freedom Unlimited earns the most for grocery: 1.5% per dollar.",
+        "reason" : "Chase Freedom Unlimited earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -27020,7 +27020,7 @@
       "wallet" : 1
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
@@ -27034,7 +27034,7 @@
         "loggableRate" : 2.7000000000000002,
         "portalNote" : null,
         "rateDisplay" : "2.7%",
-        "reason" : "Chase Freedom Unlimited earns 1.5x points on grocery. At 1.8¢ each, that's 2.7% per dollar, the most in your wallet.",
+        "reason" : "Chase Freedom Unlimited earns 1.5x points on everyday purchases. At 1.8¢ each, that's 2.7% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
@@ -27844,24 +27844,24 @@
       "wallet" : 2
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 6%"
+          "Base rate: 2%"
         ],
-        "cardId" : "amex_blue_cash_preferred",
-        "loggableRate" : 6,
+        "cardId" : "citi_double_cash",
+        "loggableRate" : 2,
         "portalNote" : null,
-        "rateDisplay" : "6%",
-        "reason" : "American Express Blue Cash Preferred earns the most for grocery: 6% per dollar.",
+        "rateDisplay" : "2%",
+        "reason" : "Citi Double Cash earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "Active Cash also earns 2% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -28660,24 +28660,24 @@
       "wallet" : 2
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 6%"
+          "Base rate: 2%"
         ],
-        "cardId" : "amex_blue_cash_preferred",
-        "loggableRate" : 6,
+        "cardId" : "citi_double_cash",
+        "loggableRate" : 2,
         "portalNote" : null,
-        "rateDisplay" : "6%",
-        "reason" : "American Express Blue Cash Preferred earns the most for grocery: 6% per dollar.",
+        "rateDisplay" : "2%",
+        "reason" : "Citi Double Cash earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "Active Cash also earns 2% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -29474,20 +29474,20 @@
       "wallet" : 3
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 4x points → 4%"
+          "Base rate: 2%"
         ],
-        "cardId" : "amex_gold",
-        "loggableRate" : 4,
+        "cardId" : "citi_double_cash",
+        "loggableRate" : 2,
         "portalNote" : null,
-        "rateDisplay" : "4%",
-        "reason" : "American Express Gold Card earns the most for grocery: 4% per dollar.",
+        "rateDisplay" : "2%",
+        "reason" : "Citi Double Cash earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -30296,29 +30296,28 @@
       "wallet" : 3
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Earns 4x points",
-          "Valued at 1.8¢\/pt → 7.2% per $1"
+          "Base rate: 2%"
         ],
-        "cardId" : "amex_gold",
-        "loggableRate" : 7.2000000000000002,
+        "cardId" : "citi_double_cash",
+        "loggableRate" : 2,
         "portalNote" : null,
-        "rateDisplay" : "7.2%",
-        "reason" : "American Express Gold Card earns 4x points on grocery. At 1.8¢ each, that's 7.2% per dollar, the most in your wallet.",
+        "rateDisplay" : "2%",
+        "reason" : "Citi Double Cash earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Amex Membership Rewards · 1.8¢ travel value",
-        "valueCaption" : "4x points · value per $1",
-        "valueMath" : "4x points × 1.8¢ = 7.2¢ per $1",
-        "valueMathShort" : "4x pts × 1.8¢"
+        "valuationBasis" : "Cash value",
+        "valueCaption" : "value per $1",
+        "valueMath" : null,
+        "valueMathShort" : null
       },
       "subKey" : "in_store",
       "wallet" : 3
@@ -31111,20 +31110,20 @@
       "wallet" : 4
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 3x points → 3%"
+          "Base rate: 1.5%"
         ],
-        "cardId" : "citi_premier",
-        "loggableRate" : 3,
+        "cardId" : "chase_freedom_unlimited",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "3%",
-        "reason" : "Citi Premier Card earns the most for grocery: 3% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "Chase Freedom Unlimited earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -31942,29 +31941,29 @@
       "wallet" : 4
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Earns 3x points",
-          "Valued at 1.6¢\/pt → 4.8% per $1"
+          "Earns 1x points",
+          "Valued at 1.6¢\/pt → 1.6% per $1"
         ],
         "cardId" : "citi_premier",
-        "loggableRate" : 4.8000000000000007,
+        "loggableRate" : 1.6000000000000001,
         "portalNote" : null,
-        "rateDisplay" : "4.8%",
-        "reason" : "Citi Premier Card earns 3x points on grocery. At 1.6¢ each, that's 4.8% per dollar, the most in your wallet.",
+        "rateDisplay" : "1.6%",
+        "reason" : "Citi Premier Card earns 1x points on everyday purchases. At 1.6¢ each, that's 1.6% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "Citi Custom Cash also earns 1.6% here. We picked Citi Premier for its purchase protection.",
         "valuationBasis" : "Citi ThankYou Points · 1.6¢ travel value",
-        "valueCaption" : "3x points · value per $1",
-        "valueMath" : "3x points × 1.6¢ = 4.8¢ per $1",
-        "valueMathShort" : "3x pts × 1.6¢"
+        "valueCaption" : "1x points · value per $1",
+        "valueMath" : "1x points × 1.6¢ = 1.6¢ per $1",
+        "valueMathShort" : "1x pts × 1.6¢"
       },
       "subKey" : "in_store",
       "wallet" : 4
@@ -32760,20 +32759,20 @@
       "wallet" : 5
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 1x points → 1%"
+          "Base rate: 1x points → 1%"
         ],
         "cardId" : "citi_custom_cash",
         "loggableRate" : 1,
         "portalNote" : null,
         "rateDisplay" : "1%",
-        "reason" : "Citi Custom Cash earns the most for grocery: 1% per dollar.",
+        "reason" : "Citi Custom Cash earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -33572,20 +33571,20 @@
       "wallet" : 5
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 1x points → 1%"
+          "Base rate: 1x points → 1%"
         ],
         "cardId" : "citi_custom_cash",
         "loggableRate" : 1,
         "portalNote" : null,
         "rateDisplay" : "1%",
-        "reason" : "Citi Custom Cash earns the most for grocery: 1% per dollar.",
+        "reason" : "Citi Custom Cash earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -34383,20 +34382,20 @@
       "wallet" : 6
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2x miles → 2%"
+          "Base rate: 2x miles → 2%"
         ],
         "cardId" : "capitalone_venture_x",
         "loggableRate" : 2,
         "portalNote" : null,
         "rateDisplay" : "2%",
-        "reason" : "Capital One Venture X earns the most for grocery: 2% per dollar.",
+        "reason" : "Capital One Venture X earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -35213,7 +35212,7 @@
       "wallet" : 6
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
@@ -35227,7 +35226,7 @@
         "loggableRate" : 3.3999999999999999,
         "portalNote" : null,
         "rateDisplay" : "3.4%",
-        "reason" : "Capital One Venture X earns 2x miles on grocery. At 1.7¢ each, that's 3.4% per dollar, the most in your wallet.",
+        "reason" : "Capital One Venture X earns 2x miles on everyday purchases. At 1.7¢ each, that's 3.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
@@ -36043,29 +36042,29 @@
       "wallet" : 7
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Earns 5x points",
-          "Valued at 0.4¢\/pt → 2% per $1"
+          "Earns 3x points",
+          "Valued at 0.4¢\/pt → 1.2% per $1"
         ],
         "cardId" : "american_express_hilton_honors_american_express_card",
-        "loggableRate" : 2,
+        "loggableRate" : 1.2000000000000002,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "Hilton Honors American Express Card earns 5x points on grocery. At 0.4¢ each, that's 2% per dollar, the most in your wallet.",
+        "rateDisplay" : "1.2%",
+        "reason" : "Hilton Honors American Express Card earns 3x points on everyday purchases. At 0.4¢ each, that's 1.2% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
         "valuationBasis" : "Hilton Honors · 0.4¢ travel value",
-        "valueCaption" : "5x points · value per $1",
-        "valueMath" : "5x points × 0.4¢ = 2.0¢ per $1",
-        "valueMathShort" : "5x pts × 0.4¢"
+        "valueCaption" : "3x points · value per $1",
+        "valueMath" : "3x points × 0.4¢ = 1.2¢ per $1",
+        "valueMathShort" : "3x pts × 0.4¢"
       },
       "subKey" : "in_store",
       "wallet" : 7
@@ -36880,29 +36879,29 @@
       "wallet" : 7
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Earns 5x points",
-          "Valued at 0.4¢\/pt → 2% per $1"
+          "Earns 1x points",
+          "Valued at 1.8¢\/pt → 1.8% per $1"
         ],
-        "cardId" : "american_express_hilton_honors_american_express_card",
-        "loggableRate" : 2,
+        "cardId" : "chase_sapphire_preferred",
+        "loggableRate" : 1.8,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "Hilton Honors American Express Card earns 5x points on grocery. At 0.4¢ each, that's 2% per dollar, the most in your wallet.",
+        "rateDisplay" : "1.8%",
+        "reason" : "Chase Sapphire Preferred earns 1x points on everyday purchases. At 1.8¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Hilton Honors · 0.4¢ travel value",
-        "valueCaption" : "5x points · value per $1",
-        "valueMath" : "5x points × 0.4¢ = 2.0¢ per $1",
-        "valueMathShort" : "5x pts × 0.4¢"
+        "valuationBasis" : "Chase Ultimate Rewards · 1.8¢ travel value",
+        "valueCaption" : "1x points · value per $1",
+        "valueMath" : "1x points × 1.8¢ = 1.8¢ per $1",
+        "valueMathShort" : "1x pts × 1.8¢"
       },
       "subKey" : "in_store",
       "wallet" : 7
@@ -37703,20 +37702,20 @@
       "wallet" : 8
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Base rate: 1.5x points → 1.5%"
         ],
-        "cardId" : "bofa_customized_cash",
-        "loggableRate" : 2,
+        "cardId" : "bofa_premium_rewards",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "Bank of America Customized Cash earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "Bank of America Premium Rewards earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -38520,20 +38519,20 @@
       "wallet" : 8
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Base rate: 1.5x points → 1.5%"
         ],
-        "cardId" : "bofa_customized_cash",
-        "loggableRate" : 2,
+        "cardId" : "bofa_premium_rewards",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "Bank of America Customized Cash earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "Bank of America Premium Rewards earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -39331,24 +39330,24 @@
       "wallet" : 9
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2x points → 2%"
+          "Base rate: 1%"
         ],
-        "cardId" : "u_s_bank_altitude_connect_visa_signature_credit_card",
-        "loggableRate" : 2,
+        "cardId" : "apple_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "Altitude Connect Visa Signature Credit Card earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Apple Card earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "Autograph also earns 1% here. Its points can be worth more for travel, so try Points & miles.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -40158,28 +40157,29 @@
       "wallet" : 9
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2x points → 2%"
+          "Earns 1x points",
+          "Valued at 1.5¢\/pt → 1.5% per $1"
         ],
-        "cardId" : "u_s_bank_altitude_connect_visa_signature_credit_card",
-        "loggableRate" : 2,
+        "cardId" : "wellsfargo_autograph",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "Altitude Connect Visa Signature Credit Card earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "Wells Fargo Autograph earns 1x points on everyday purchases. At 1.5¢ each, that's 1.5% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "Wells Fargo Rewards · 1.5¢ travel value",
+        "valueCaption" : "1x points · value per $1",
+        "valueMath" : "1x points × 1.5¢ = 1.5¢ per $1",
+        "valueMathShort" : "1x pts × 1.5¢"
       },
       "subKey" : "in_store",
       "wallet" : 9
@@ -40973,20 +40973,20 @@
       "wallet" : 10
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 3%"
+          "Base rate: 1%"
         ],
         "cardId" : "capital_one_savorone_student",
-        "loggableRate" : 3,
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "3%",
-        "reason" : "Capital One Savor Student earns the most for grocery: 3% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Capital One Savor Student earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -41784,20 +41784,20 @@
       "wallet" : 10
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 3%"
+          "Base rate: 1%"
         ],
         "cardId" : "capital_one_savorone_student",
-        "loggableRate" : 3,
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "3%",
-        "reason" : "Capital One Savor Student earns the most for grocery: 3% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Capital One Savor Student earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -42598,20 +42598,20 @@
       "wallet" : 11
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 1.5x points → 1.5%"
+          "Base rate: 1.5x points → 1.5%"
         ],
         "cardId" : "bofa_travel_rewards",
         "loggableRate" : 1.5,
         "portalNote" : null,
         "rateDisplay" : "1.5%",
-        "reason" : "Bank of America Travel Rewards earns the most for grocery: 1.5% per dollar.",
+        "reason" : "Bank of America Travel Rewards earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -43413,20 +43413,20 @@
       "wallet" : 11
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 1.5x points → 1.5%"
+          "Base rate: 1.5x points → 1.5%"
         ],
         "cardId" : "bofa_travel_rewards",
         "loggableRate" : 1.5,
         "portalNote" : null,
         "rateDisplay" : "1.5%",
-        "reason" : "Bank of America Travel Rewards earns the most for grocery: 1.5% per dollar.",
+        "reason" : "Bank of America Travel Rewards earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -44225,20 +44225,20 @@
       "wallet" : 12
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 4%"
+          "Base rate: 1.5x points → 1.5%"
         ],
-        "cardId" : "verizon_visa",
-        "loggableRate" : 4,
+        "cardId" : "chase_ink_business_unlimited_credit_card",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "4%",
-        "reason" : "Verizon Visa Card earns the most for grocery: 4% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "Ink Business Unlimited Credit Card earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -45051,28 +45051,29 @@
       "wallet" : 12
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 4%"
+          "Earns 1.5x points",
+          "Valued at 1.8¢\/pt → 2.7% per $1"
         ],
-        "cardId" : "verizon_visa",
-        "loggableRate" : 4,
+        "cardId" : "chase_ink_business_unlimited_credit_card",
+        "loggableRate" : 2.7000000000000002,
         "portalNote" : null,
-        "rateDisplay" : "4%",
-        "reason" : "Verizon Visa Card earns the most for grocery: 4% per dollar.",
+        "rateDisplay" : "2.7%",
+        "reason" : "Ink Business Unlimited Credit Card earns 1.5x points on everyday purchases. At 1.8¢ each, that's 2.7% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "Chase Ultimate Rewards · 1.8¢ travel value",
+        "valueCaption" : "1.5x points · value per $1",
+        "valueMath" : "1.5x points × 1.8¢ = 2.7¢ per $1",
+        "valueMathShort" : "1.5x pts × 1.8¢"
       },
       "subKey" : "in_store",
       "wallet" : 12
@@ -45866,7 +45867,7 @@
       "wallet" : 13
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
@@ -46688,7 +46689,7 @@
       "wallet" : 13
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
@@ -47502,20 +47503,20 @@
       "wallet" : 14
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 4%"
+          "Base rate: 1.5%"
         ],
-        "cardId" : "verizon_visa",
-        "loggableRate" : 4,
+        "cardId" : "mission_lane_mission_lane_silver_line_visa",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "4%",
-        "reason" : "Verizon Visa Card earns the most for grocery: 4% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "Mission Lane Silver Line Visa earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -48312,20 +48313,20 @@
       "wallet" : 14
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 4%"
+          "Base rate: 1.5%"
         ],
-        "cardId" : "verizon_visa",
-        "loggableRate" : 4,
+        "cardId" : "mission_lane_mission_lane_silver_line_visa",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "4%",
-        "reason" : "Verizon Visa Card earns the most for grocery: 4% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "Mission Lane Silver Line Visa earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -49122,20 +49123,20 @@
       "wallet" : 15
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2x miles → 2%"
+          "Base rate: 2x miles → 2%"
         ],
         "cardId" : "capital_one_capital_one_venture_x_business",
         "loggableRate" : 2,
         "portalNote" : null,
         "rateDisplay" : "2%",
-        "reason" : "Capital One Venture X Business earns the most for grocery: 2% per dollar.",
+        "reason" : "Capital One Venture X Business earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -49955,7 +49956,7 @@
       "wallet" : 15
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
@@ -49969,7 +49970,7 @@
         "loggableRate" : 3.3999999999999999,
         "portalNote" : null,
         "rateDisplay" : "3.4%",
-        "reason" : "Capital One Venture X Business earns 2x miles on grocery. At 1.7¢ each, that's 3.4% per dollar, the most in your wallet.",
+        "reason" : "Capital One Venture X Business earns 2x miles on everyday purchases. At 1.7¢ each, that's 3.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
@@ -50772,20 +50773,20 @@
       "wallet" : 16
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 1.25x miles → 1.25%"
+          "Base rate: 1.25x miles → 1.25%"
         ],
         "cardId" : "capitalone_ventureone",
         "loggableRate" : 1.25,
         "portalNote" : null,
         "rateDisplay" : "1.25%",
-        "reason" : "Capital One VentureOne earns the most for grocery: 1.25% per dollar.",
+        "reason" : "Capital One VentureOne earns the most for everyday purchases: 1.25% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -51605,7 +51606,7 @@
       "wallet" : 16
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
@@ -51619,7 +51620,7 @@
         "loggableRate" : 2.125,
         "portalNote" : null,
         "rateDisplay" : "2.12%",
-        "reason" : "Capital One VentureOne earns 1.25x miles on grocery. At 1.7¢ each, that's 2.12% per dollar, the most in your wallet.",
+        "reason" : "Capital One VentureOne earns 1.25x miles on everyday purchases. At 1.7¢ each, that's 2.12% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
@@ -52422,24 +52423,24 @@
       "wallet" : 17
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 3x miles → 3%"
+          "Base rate: 1%"
         ],
-        "cardId" : "chase_aeroplan",
-        "loggableRate" : 3,
+        "cardId" : "citi_costco_anywhere_visa_business_card_by_citi",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "3%",
-        "reason" : "Aeroplan Credit Card earns the most for grocery: 3% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Costco Anywhere Visa Business Card by Citi earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : "USAA Cashback Rewards Plus Amex also earns 3% here, but only up to a spending limit. We picked Aeroplan because it has no limit.",
+        "tieNote" : "Truist Enjoy Beyond also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -53253,29 +53254,29 @@
       "wallet" : 17
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Earns 3x miles",
-          "Valued at 1.3¢\/pt → 3.9% per $1"
+          "Earns 1x miles",
+          "Valued at 1.3¢\/pt → 1.3% per $1"
         ],
         "cardId" : "chase_aeroplan",
-        "loggableRate" : 3.9000000000000004,
+        "loggableRate" : 1.3,
         "portalNote" : null,
-        "rateDisplay" : "3.9%",
-        "reason" : "Aeroplan Credit Card earns 3x miles on grocery. At 1.3¢ each, that's 3.9% per dollar, the most in your wallet.",
+        "rateDisplay" : "1.3%",
+        "reason" : "Aeroplan Credit Card earns 1x miles on everyday purchases. At 1.3¢ each, that's 1.3% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
         "valuationBasis" : "Air Canada Aeroplan · 1.3¢ travel value",
-        "valueCaption" : "3x miles · value per $1",
-        "valueMath" : "3x miles × 1.3¢ = 3.9¢ per $1",
-        "valueMathShort" : "3x pts × 1.3¢"
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.3¢ = 1.3¢ per $1",
+        "valueMathShort" : "1x pts × 1.3¢"
       },
       "subKey" : "in_store",
       "wallet" : 17
@@ -54086,28 +54087,29 @@
       "wallet" : 18
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 3%"
+          "Earns 2x points",
+          "Valued at 0.7¢\/pt → 1.4% per $1"
         ],
-        "cardId" : "capital_one_savorone_student",
-        "loggableRate" : 3,
+        "cardId" : "marriott_boundless",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "3%",
-        "reason" : "Capital One Savor Student earns the most for grocery: 3% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Marriott Bonvoy Boundless earns 2x points on everyday purchases. At 0.7¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "Marriott Bonvoy · 0.7¢ travel value",
+        "valueCaption" : "2x points · value per $1",
+        "valueMath" : "2x points × 0.7¢ = 1.4¢ per $1",
+        "valueMathShort" : "2x pts × 0.7¢"
       },
       "subKey" : "in_store",
       "wallet" : 18
@@ -54918,28 +54920,29 @@
       "wallet" : 18
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 3%"
+          "Earns 2x points",
+          "Valued at 0.7¢\/pt → 1.4% per $1"
         ],
-        "cardId" : "capital_one_savorone_student",
-        "loggableRate" : 3,
+        "cardId" : "marriott_boundless",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "3%",
-        "reason" : "Capital One Savor Student earns the most for grocery: 3% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Marriott Bonvoy Boundless earns 2x points on everyday purchases. At 0.7¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "Marriott Bonvoy · 0.7¢ travel value",
+        "valueCaption" : "2x points · value per $1",
+        "valueMath" : "2x points × 0.7¢ = 1.4¢ per $1",
+        "valueMathShort" : "2x pts × 0.7¢"
       },
       "subKey" : "in_store",
       "wallet" : 18
@@ -55754,21 +55757,21 @@
       "wallet" : 19
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 1.5x miles → 1.5%",
+          "Base rate: 1.5x miles → 1.5%",
           "BJ's One+ Mastercard earns 2% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
         "cardId" : "chase_united_club_business_card",
         "loggableRate" : 1.5,
         "portalNote" : null,
         "rateDisplay" : "1.5%",
-        "reason" : "United Club Business Card earns the most for grocery: 1.5% per dollar.",
+        "reason" : "United Club Business Card earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -56611,7 +56614,7 @@
       "wallet" : 19
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
@@ -56626,7 +56629,7 @@
         "loggableRate" : 1.7999999999999998,
         "portalNote" : null,
         "rateDisplay" : "1.8%",
-        "reason" : "United Club Business Card earns 1.5x miles on grocery. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
+        "reason" : "United Club Business Card earns 1.5x miles on everyday purchases. At 1.2¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
@@ -57431,20 +57434,20 @@
       "wallet" : 20
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 1.5x miles → 1.5%"
+          "Base rate: 1.5x miles → 1.5%"
         ],
         "cardId" : "chase_united_club_business_card",
         "loggableRate" : 1.5,
         "portalNote" : null,
         "rateDisplay" : "1.5%",
-        "reason" : "United Club Business Card earns the most for grocery: 1.5% per dollar.",
+        "reason" : "United Club Business Card earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -58264,7 +58267,7 @@
       "wallet" : 20
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
@@ -58278,7 +58281,7 @@
         "loggableRate" : 1.8,
         "portalNote" : null,
         "rateDisplay" : "1.8%",
-        "reason" : "American Express Platinum earns 1x points on grocery. At 1.8¢ each, that's 1.8% per dollar, the most in your wallet.",
+        "reason" : "American Express Platinum earns 1x points on everyday purchases. At 1.8¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
@@ -59081,24 +59084,24 @@
       "wallet" : 21
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 4%"
+          "Base rate: 1.5%"
         ],
-        "cardId" : "verizon_visa",
-        "loggableRate" : 4,
+        "cardId" : "amex_cash_magnet",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "4%",
-        "reason" : "Verizon Visa Card earns the most for grocery: 4% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "American Express Cash Magnet Card earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "Business Advantage Unlimited Cash Rewards also earns 1.5% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -59891,24 +59894,24 @@
       "wallet" : 21
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 4%"
+          "Base rate: 1.5%"
         ],
-        "cardId" : "verizon_visa",
-        "loggableRate" : 4,
+        "cardId" : "amex_cash_magnet",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "4%",
-        "reason" : "Verizon Visa Card earns the most for grocery: 4% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "American Express Cash Magnet Card earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "Business Advantage Unlimited Cash Rewards also earns 1.5% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -60707,29 +60710,28 @@
       "wallet" : 22
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Earns 5x points",
-          "Valued at 0.6¢\/pt → 3% per $1"
+          "Base rate: 1.5%"
         ],
-        "cardId" : "wells_fargo_choice_select_card",
-        "loggableRate" : 3,
+        "cardId" : "capitalone_quick_silver",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "3%",
-        "reason" : "Choice Privileges Select Mastercard earns 5x points on grocery. At 0.6¢ each, that's 3% per dollar, the most in your wallet.",
+        "rateDisplay" : "1.5%",
+        "reason" : "Capital One Quicksilver earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
-        "valuationBasis" : "Choice Privileges · 0.6¢ travel value",
-        "valueCaption" : "5x points · value per $1",
-        "valueMath" : "5x points × 0.6¢ = 3.0¢ per $1",
-        "valueMathShort" : "5x pts × 0.6¢"
+        "tieNote" : "Truist Enjoy Cash  (1.5%) also earns 1.5% here. Either one works.",
+        "valuationBasis" : "Cash value",
+        "valueCaption" : "value per $1",
+        "valueMath" : null,
+        "valueMathShort" : null
       },
       "subKey" : "in_store",
       "wallet" : 22
@@ -61542,29 +61544,29 @@
       "wallet" : 22
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Earns 5x points",
-          "Valued at 0.6¢\/pt → 3% per $1"
+          "Earns 1x points",
+          "Valued at 1.8¢\/pt → 1.8% per $1"
         ],
-        "cardId" : "wells_fargo_choice_select_card",
-        "loggableRate" : 3,
+        "cardId" : "american_express_american_express_business_gold_card",
+        "loggableRate" : 1.8,
         "portalNote" : null,
-        "rateDisplay" : "3%",
-        "reason" : "Choice Privileges Select Mastercard earns 5x points on grocery. At 0.6¢ each, that's 3% per dollar, the most in your wallet.",
+        "rateDisplay" : "1.8%",
+        "reason" : "American Express Business Gold Card earns 1x points on everyday purchases. At 1.8¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
-        "valuationBasis" : "Choice Privileges · 0.6¢ travel value",
-        "valueCaption" : "5x points · value per $1",
-        "valueMath" : "5x points × 0.6¢ = 3.0¢ per $1",
-        "valueMathShort" : "5x pts × 0.6¢"
+        "tieNote" : "Amex Platinum also earns 1.8% here. We picked Amex Business Gold for its purchase protection.",
+        "valuationBasis" : "Amex Membership Rewards · 1.8¢ travel value",
+        "valueCaption" : "1x points · value per $1",
+        "valueMath" : "1x points × 1.8¢ = 1.8¢ per $1",
+        "valueMathShort" : "1x pts × 1.8¢"
       },
       "subKey" : "in_store",
       "wallet" : 22
@@ -62359,20 +62361,20 @@
       "wallet" : 23
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2x miles → 2%"
+          "Base rate: 2x miles → 2%"
         ],
         "cardId" : "capitalone_venture",
         "loggableRate" : 2,
         "portalNote" : null,
         "rateDisplay" : "2%",
-        "reason" : "Capital One Venture earns the most for grocery: 2% per dollar.",
+        "reason" : "Capital One Venture earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -63191,7 +63193,7 @@
       "wallet" : 23
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
@@ -63205,7 +63207,7 @@
         "loggableRate" : 3.3999999999999999,
         "portalNote" : null,
         "rateDisplay" : "3.4%",
-        "reason" : "Capital One Venture earns 2x miles on grocery. At 1.7¢ each, that's 3.4% per dollar, the most in your wallet.",
+        "reason" : "Capital One Venture earns 2x miles on everyday purchases. At 1.7¢ each, that's 3.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
@@ -64007,24 +64009,24 @@
       "wallet" : 24
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 3x points → 3%"
+          "Base rate: 1%"
         ],
-        "cardId" : "navy_federal_more_rewards_american_express",
-        "loggableRate" : 3,
+        "cardId" : "bank_of_america_bank_of_america_business_advantage_customized_cash_rewards",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "3%",
-        "reason" : "More Rewards American Express earns the most for grocery: 3% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Bank of America Business Advantage Customized Cash Rewards earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "Breeze Easy Visa Signature also earns 1% here. We picked Business Advantage Customized Cash Rewards for guaranteed cash back.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -64831,28 +64833,29 @@
       "wallet" : 24
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 3x points → 3%"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1"
         ],
-        "cardId" : "navy_federal_more_rewards_american_express",
-        "loggableRate" : 3,
+        "cardId" : "barclays_hawaiian_airlines",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "3%",
-        "reason" : "More Rewards American Express earns the most for grocery: 3% per dollar.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Hawaiian Airlines World Elite Mastercard earns 1x miles on everyday purchases. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "Atmos Rewards · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : "in_store",
       "wallet" : 24
@@ -65648,20 +65651,20 @@
       "wallet" : 25
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Base rate: 2%"
         ],
         "cardId" : "u_s_bank_u_s_bank_business_essentials_visa",
         "loggableRate" : 2,
         "portalNote" : null,
         "rateDisplay" : "2%",
-        "reason" : "U.S. Bank Business Essentials Visa earns the most for grocery: 2% per dollar.",
+        "reason" : "U.S. Bank Business Essentials Visa earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -66463,20 +66466,20 @@
       "wallet" : 25
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Base rate: 2%"
         ],
         "cardId" : "u_s_bank_u_s_bank_business_essentials_visa",
         "loggableRate" : 2,
         "portalNote" : null,
         "rateDisplay" : "2%",
-        "reason" : "U.S. Bank Business Essentials Visa earns the most for grocery: 2% per dollar.",
+        "reason" : "U.S. Bank Business Essentials Visa earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -67275,20 +67278,20 @@
       "wallet" : 26
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Base rate: 2%"
         ],
         "cardId" : "american_express_american_express_coinbase_one",
         "loggableRate" : 2,
         "portalNote" : null,
         "rateDisplay" : "2%",
-        "reason" : "Coinbase One Card earns the most for grocery: 2% per dollar.",
+        "reason" : "Coinbase One Card earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -68085,20 +68088,20 @@
       "wallet" : 26
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Base rate: 2%"
         ],
         "cardId" : "american_express_american_express_coinbase_one",
         "loggableRate" : 2,
         "portalNote" : null,
         "rateDisplay" : "2%",
-        "reason" : "Coinbase One Card earns the most for grocery: 2% per dollar.",
+        "reason" : "Coinbase One Card earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -68911,24 +68914,25 @@
       "wallet" : 27
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2x points → 2%"
+          "Base rate: 1x miles → 1%",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "barclays_jetblue_premier_card",
-        "loggableRate" : 2,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "JetBlue Premier Card earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "JetBlue Premier also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -69764,29 +69768,30 @@
       "wallet" : 27
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Earns 2x points",
-          "Valued at 1.3¢\/pt → 2.6% per $1"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1",
+          "BJ's One Mastercard earns 1.5% here in BJ's rewards. RightCard counts those only at BJ's. You can change that on the card's page."
         ],
-        "cardId" : "barclays_jetblue_premier_card",
-        "loggableRate" : 2.6000000000000001,
+        "cardId" : "citi_citi_aadvantage_business_card",
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "2.6%",
-        "reason" : "JetBlue Premier Card earns 2x points on grocery. At 1.3¢ each, that's 2.6% per dollar, the most in your wallet.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Citi \/ AAdvantage Business World Elite Mastercard earns 1x miles on everyday purchases. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "JetBlue TrueBlue · 1.3¢ travel value",
-        "valueCaption" : "2x points · value per $1",
-        "valueMath" : "2x points × 1.3¢ = 2.6¢ per $1",
-        "valueMathShort" : "2x pts × 1.3¢"
+        "valuationBasis" : "American AAdvantage · 1.4¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : "in_store",
       "wallet" : 27
@@ -70585,20 +70590,20 @@
       "wallet" : 28
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2x points → 2%"
+          "Base rate: 2x points → 2%"
         ],
         "cardId" : "american_express_the_blue_business_plus_credit_card_from_american_express",
         "loggableRate" : 2,
         "portalNote" : null,
         "rateDisplay" : "2%",
-        "reason" : "The Blue Business Plus Credit Card from American Express earns the most for grocery: 2% per dollar.",
+        "reason" : "The Blue Business Plus Credit Card from American Express earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -71418,7 +71423,7 @@
       "wallet" : 28
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
@@ -71432,7 +71437,7 @@
         "loggableRate" : 3.6000000000000001,
         "portalNote" : null,
         "rateDisplay" : "3.6%",
-        "reason" : "The Blue Business Plus Credit Card from American Express earns 2x points on grocery. At 1.8¢ each, that's 3.6% per dollar, the most in your wallet.",
+        "reason" : "The Blue Business Plus Credit Card from American Express earns 2x points on everyday purchases. At 1.8¢ each, that's 3.6% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
@@ -72235,20 +72240,20 @@
       "wallet" : 29
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2x points → 2%"
+          "Base rate: 2x points → 2%"
         ],
         "cardId" : "navy_federal_visa_signature_flagship_rewards",
         "loggableRate" : 2,
         "portalNote" : null,
         "rateDisplay" : "2%",
-        "reason" : "Visa Signature Flagship Rewards earns the most for grocery: 2% per dollar.",
+        "reason" : "Visa Signature Flagship Rewards earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -73063,7 +73068,7 @@
       "wallet" : 29
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
@@ -73077,7 +73082,7 @@
         "loggableRate" : 2.4000000000000004,
         "portalNote" : null,
         "rateDisplay" : "2.4%",
-        "reason" : "Citi Strata Elite Card earns 1.5x points on grocery. At 1.6¢ each, that's 2.4% per dollar, the most in your wallet.",
+        "reason" : "Citi Strata Elite Card earns 1.5x points on everyday purchases. At 1.6¢ each, that's 2.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
@@ -73902,29 +73907,29 @@
       "wallet" : 30
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Earns 4x points",
-          "Valued at 0.6¢\/pt → 2.4% per $1"
+          "Earns 2x points",
+          "Valued at 0.6¢\/pt → 1.2% per $1"
         ],
         "cardId" : "first_bank_trust_best_western_rewards_premium_visa_signature_card",
-        "loggableRate" : 2.3999999999999999,
+        "loggableRate" : 1.2,
         "portalNote" : null,
-        "rateDisplay" : "2.4%",
-        "reason" : "Best Western Rewards Premium Visa Signature Card earns 4x points on grocery. At 0.6¢ each, that's 2.4% per dollar, the most in your wallet.",
+        "rateDisplay" : "1.2%",
+        "reason" : "Best Western Rewards Premium Visa Signature Card earns 2x points on everyday purchases. At 0.6¢ each, that's 1.2% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
         "valuationBasis" : "Best Western Rewards · 0.6¢ travel value",
-        "valueCaption" : "4x points · value per $1",
-        "valueMath" : "4x points × 0.6¢ = 2.4¢ per $1",
-        "valueMathShort" : "4x pts × 0.6¢"
+        "valueCaption" : "2x points · value per $1",
+        "valueMath" : "2x points × 0.6¢ = 1.2¢ per $1",
+        "valueMathShort" : "2x pts × 0.6¢"
       },
       "subKey" : "in_store",
       "wallet" : 30
@@ -74741,29 +74746,29 @@
       "wallet" : 30
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Earns 2x miles",
-          "Valued at 1.4¢\/pt → 2.8% per $1"
+          "Earns 1x miles",
+          "Valued at 1.4¢\/pt → 1.4% per $1"
         ],
         "cardId" : "barclays_hawaiian_airlines",
-        "loggableRate" : 2.7999999999999998,
+        "loggableRate" : 1.3999999999999999,
         "portalNote" : null,
-        "rateDisplay" : "2.8%",
-        "reason" : "Hawaiian Airlines World Elite Mastercard earns 2x miles on grocery. At 1.4¢ each, that's 2.8% per dollar, the most in your wallet.",
+        "rateDisplay" : "1.4%",
+        "reason" : "Hawaiian Airlines World Elite Mastercard earns 1x miles on everyday purchases. At 1.4¢ each, that's 1.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
         "valuationBasis" : "Atmos Rewards · 1.4¢ travel value",
-        "valueCaption" : "2x miles · value per $1",
-        "valueMath" : "2x miles × 1.4¢ = 2.8¢ per $1",
-        "valueMathShort" : "2x pts × 1.4¢"
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.4¢ = 1.4¢ per $1",
+        "valueMathShort" : "1x pts × 1.4¢"
       },
       "subKey" : "in_store",
       "wallet" : 30
@@ -75558,20 +75563,20 @@
       "wallet" : 31
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2x miles → 2%"
+          "Base rate: 1.5%"
         ],
-        "cardId" : "delta_skymiles_platinum",
-        "loggableRate" : 2,
+        "cardId" : "penfed_power_cash_rewards",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "Delta SkyMiles Platinum American Express earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1.5%",
+        "reason" : "PenFed Power Cash Rewards Visa Signature earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -76377,29 +76382,28 @@
       "wallet" : 31
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Earns 2x miles",
-          "Valued at 1.1¢\/pt → 2.2% per $1"
+          "Base rate: 1.5%"
         ],
-        "cardId" : "delta_skymiles_platinum",
-        "loggableRate" : 2.2000000000000002,
+        "cardId" : "penfed_power_cash_rewards",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "2.2%",
-        "reason" : "Delta SkyMiles Platinum American Express earns 2x miles on grocery. At 1.1¢ each, that's 2.2% per dollar, the most in your wallet.",
+        "rateDisplay" : "1.5%",
+        "reason" : "PenFed Power Cash Rewards Visa Signature earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Delta SkyMiles · 1.1¢ travel value",
-        "valueCaption" : "2x miles · value per $1",
-        "valueMath" : "2x miles × 1.1¢ = 2.2¢ per $1",
-        "valueMathShort" : "2x pts × 1.1¢"
+        "valuationBasis" : "Cash value",
+        "valueCaption" : "value per $1",
+        "valueMath" : null,
+        "valueMathShort" : null
       },
       "subKey" : "in_store",
       "wallet" : 31
@@ -77200,29 +77204,28 @@
       "wallet" : 32
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Earns 2x points",
-          "Valued at 0.7¢\/pt → 1.4% per $1"
+          "Base rate: 1%"
         ],
-        "cardId" : "chase_chase_marriott_bonvoy_bold_credit_card",
-        "loggableRate" : 1.3999999999999999,
+        "cardId" : "discover_discover_it_student_chrome",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.4%",
-        "reason" : "Chase Marriott Bonvoy Bold Credit Card earns 2x points on grocery. At 0.7¢ each, that's 1.4% per dollar, the most in your wallet.",
+        "rateDisplay" : "1%",
+        "reason" : "Discover it Student Chrome earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Marriott Bonvoy · 0.7¢ travel value",
-        "valueCaption" : "2x points · value per $1",
-        "valueMath" : "2x points × 0.7¢ = 1.4¢ per $1",
-        "valueMathShort" : "2x pts × 0.7¢"
+        "valuationBasis" : "Cash value",
+        "valueCaption" : "value per $1",
+        "valueMath" : null,
+        "valueMathShort" : null
       },
       "subKey" : "in_store",
       "wallet" : 32
@@ -78023,29 +78026,28 @@
       "wallet" : 32
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Earns 2x points",
-          "Valued at 0.7¢\/pt → 1.4% per $1"
+          "Base rate: 1%"
         ],
-        "cardId" : "chase_chase_marriott_bonvoy_bold_credit_card",
-        "loggableRate" : 1.3999999999999999,
+        "cardId" : "discover_discover_it_student_chrome",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "1.4%",
-        "reason" : "Chase Marriott Bonvoy Bold Credit Card earns 2x points on grocery. At 0.7¢ each, that's 1.4% per dollar, the most in your wallet.",
+        "rateDisplay" : "1%",
+        "reason" : "Discover it Student Chrome earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Marriott Bonvoy · 0.7¢ travel value",
-        "valueCaption" : "2x points · value per $1",
-        "valueMath" : "2x points × 0.7¢ = 1.4¢ per $1",
-        "valueMathShort" : "2x pts × 0.7¢"
+        "valuationBasis" : "Cash value",
+        "valueCaption" : "value per $1",
+        "valueMath" : null,
+        "valueMathShort" : null
       },
       "subKey" : "in_store",
       "wallet" : 32
@@ -78835,20 +78837,20 @@
       "wallet" : 33
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2x miles → 2%"
+          "Base rate: 2x miles → 2%"
         ],
         "cardId" : "capitalone_venture_x",
         "loggableRate" : 2,
         "portalNote" : null,
         "rateDisplay" : "2%",
-        "reason" : "Capital One Venture X earns the most for grocery: 2% per dollar.",
+        "reason" : "Capital One Venture X earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -79668,7 +79670,7 @@
       "wallet" : 33
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
@@ -79682,7 +79684,7 @@
         "loggableRate" : 3.3999999999999999,
         "portalNote" : null,
         "rateDisplay" : "3.4%",
-        "reason" : "Capital One Venture X earns 2x miles on grocery. At 1.7¢ each, that's 3.4% per dollar, the most in your wallet.",
+        "reason" : "Capital One Venture X earns 2x miles on everyday purchases. At 1.7¢ each, that's 3.4% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
@@ -80486,20 +80488,20 @@
       "wallet" : 34
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 6%"
+          "Base rate: 2x points → 2%"
         ],
-        "cardId" : "amex_blue_cash_preferred",
-        "loggableRate" : 6,
+        "cardId" : "navy_federal_visa_signature_flagship_rewards",
+        "loggableRate" : 2,
         "portalNote" : null,
-        "rateDisplay" : "6%",
-        "reason" : "American Express Blue Cash Preferred earns the most for grocery: 6% per dollar.",
+        "rateDisplay" : "2%",
+        "reason" : "Visa Signature Flagship Rewards earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -81298,20 +81300,20 @@
       "wallet" : 34
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 6%"
+          "Base rate: 2x points → 2%"
         ],
-        "cardId" : "amex_blue_cash_preferred",
-        "loggableRate" : 6,
+        "cardId" : "navy_federal_visa_signature_flagship_rewards",
+        "loggableRate" : 2,
         "portalNote" : null,
-        "rateDisplay" : "6%",
-        "reason" : "American Express Blue Cash Preferred earns the most for grocery: 6% per dollar.",
+        "rateDisplay" : "2%",
+        "reason" : "Visa Signature Flagship Rewards earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -82109,20 +82111,20 @@
       "wallet" : 35
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2x points → 2%"
+          "Base rate: 1x points → 1%"
         ],
         "cardId" : "barclays_jetblue_card",
-        "loggableRate" : 2,
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "2%",
-        "reason" : "JetBlue Card earns the most for grocery: 2% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "JetBlue Card earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -82942,29 +82944,29 @@
       "wallet" : 35
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Earns 2x points",
-          "Valued at 1.3¢\/pt → 2.6% per $1"
+          "Earns 1x points",
+          "Valued at 1.3¢\/pt → 1.3% per $1"
         ],
         "cardId" : "barclays_jetblue_card",
-        "loggableRate" : 2.6000000000000001,
+        "loggableRate" : 1.3,
         "portalNote" : null,
-        "rateDisplay" : "2.6%",
-        "reason" : "JetBlue Card earns 2x points on grocery. At 1.3¢ each, that's 2.6% per dollar, the most in your wallet.",
+        "rateDisplay" : "1.3%",
+        "reason" : "JetBlue Card earns 1x points on everyday purchases. At 1.3¢ each, that's 1.3% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
         "valuationBasis" : "JetBlue TrueBlue · 1.3¢ travel value",
-        "valueCaption" : "2x points · value per $1",
-        "valueMath" : "2x points × 1.3¢ = 2.6¢ per $1",
-        "valueMathShort" : "2x pts × 1.3¢"
+        "valueCaption" : "1x points · value per $1",
+        "valueMath" : "1x points × 1.3¢ = 1.3¢ per $1",
+        "valueMathShort" : "1x pts × 1.3¢"
       },
       "subKey" : "in_store",
       "wallet" : 35
@@ -83759,24 +83761,24 @@
       "wallet" : 36
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 4%"
+          "Base rate: 1%"
         ],
-        "cardId" : "verizon_visa",
-        "loggableRate" : 4,
+        "cardId" : "amex_blue_cash_everyday",
+        "loggableRate" : 1,
         "portalNote" : null,
-        "rateDisplay" : "4%",
-        "reason" : "Verizon Visa Card earns the most for grocery: 4% per dollar.",
+        "rateDisplay" : "1%",
+        "reason" : "American Express Blue Cash Everyday earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : null,
+        "tieNote" : "SavorOne also earns 1% here. Either one works.",
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -84578,28 +84580,29 @@
       "wallet" : 36
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 4%"
+          "Earns 1x miles",
+          "Valued at 1.3¢\/pt → 1.3% per $1"
         ],
-        "cardId" : "verizon_visa",
-        "loggableRate" : 4,
+        "cardId" : "u_s_bank_korean_air_skypass_visa",
+        "loggableRate" : 1.3,
         "portalNote" : null,
-        "rateDisplay" : "4%",
-        "reason" : "Verizon Visa Card earns the most for grocery: 4% per dollar.",
+        "rateDisplay" : "1.3%",
+        "reason" : "Korean Air SKYPASS Visa earns 1x miles on everyday purchases. At 1.3¢ each, that's 1.3% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Cash value",
-        "valueCaption" : "value per $1",
-        "valueMath" : null,
-        "valueMathShort" : null
+        "valuationBasis" : "Korean Air SKYPASS · 1.3¢ travel value",
+        "valueCaption" : "1x miles · value per $1",
+        "valueMath" : "1x miles × 1.3¢ = 1.3¢ per $1",
+        "valueMathShort" : "1x pts × 1.3¢"
       },
       "subKey" : "in_store",
       "wallet" : 36
@@ -85391,24 +85394,24 @@
       "wallet" : 37
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 2%"
+          "Base rate: 2%"
         ],
         "cardId" : "capital_one_capital_one_spark_cash",
         "loggableRate" : 2,
         "portalNote" : null,
         "rateDisplay" : "2%",
-        "reason" : "Capital One Spark Cash earns the most for grocery: 2% per dollar.",
+        "reason" : "Capital One Spark Cash earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
-        "tieNote" : "Southwest Rapid Rewards Premier also earns 2% here, but only up to a spending limit. We picked Spark Cash because it has no limit.",
+        "tieNote" : null,
         "valuationBasis" : "Cash value",
         "valueCaption" : "value per $1",
         "valueMath" : null,
@@ -86208,29 +86211,28 @@
       "wallet" : 37
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Earns 2x points",
-          "Valued at 1.2¢\/pt → 2.4% per $1"
+          "Base rate: 2%"
         ],
-        "cardId" : "chase_southwest_premier",
-        "loggableRate" : 2.3999999999999999,
+        "cardId" : "capital_one_capital_one_spark_cash",
+        "loggableRate" : 2,
         "portalNote" : null,
-        "rateDisplay" : "2.4%",
-        "reason" : "Southwest Rapid Rewards Premier Credit Card earns 2x points on grocery. At 1.2¢ each, that's 2.4% per dollar, the most in your wallet.",
+        "rateDisplay" : "2%",
+        "reason" : "Capital One Spark Cash earns the most for everyday purchases: 2% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Southwest Rapid Rewards · 1.2¢ travel value",
-        "valueCaption" : "2x points · value per $1",
-        "valueMath" : "2x points × 1.2¢ = 2.4¢ per $1",
-        "valueMathShort" : "2x pts × 1.2¢"
+        "valuationBasis" : "Cash value",
+        "valueCaption" : "value per $1",
+        "valueMath" : null,
+        "valueMathShort" : null
       },
       "subKey" : "in_store",
       "wallet" : 37
@@ -87026,29 +87028,28 @@
       "wallet" : 38
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Earns 5x points",
-          "Valued at 0.6¢\/pt → 3% per $1"
+          "Base rate: 1.5x points → 1.5%"
         ],
-        "cardId" : "wells_fargo_choice_select_card",
-        "loggableRate" : 3,
+        "cardId" : "bofa_premium_rewards",
+        "loggableRate" : 1.5,
         "portalNote" : null,
-        "rateDisplay" : "3%",
-        "reason" : "Choice Privileges Select Mastercard earns 5x points on grocery. At 0.6¢ each, that's 3% per dollar, the most in your wallet.",
+        "rateDisplay" : "1.5%",
+        "reason" : "Bank of America Premium Rewards earns the most for everyday purchases: 1.5% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Choice Privileges · 0.6¢ travel value",
-        "valueCaption" : "5x points · value per $1",
-        "valueMath" : "5x points × 0.6¢ = 3.0¢ per $1",
-        "valueMathShort" : "5x pts × 0.6¢"
+        "valuationBasis" : "Cash value",
+        "valueCaption" : "value per $1",
+        "valueMath" : null,
+        "valueMathShort" : null
       },
       "subKey" : "in_store",
       "wallet" : 38
@@ -87861,29 +87862,29 @@
       "wallet" : 38
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "smart",
       "result" : {
         "breakdownLines" : [
-          "Earns 5x points",
-          "Valued at 0.6¢\/pt → 3% per $1"
+          "Earns 1x points",
+          "Valued at 1.8¢\/pt → 1.8% per $1"
         ],
-        "cardId" : "wells_fargo_choice_select_card",
-        "loggableRate" : 3,
+        "cardId" : "chase_ink_business_preferred_credit_card",
+        "loggableRate" : 1.8,
         "portalNote" : null,
-        "rateDisplay" : "3%",
-        "reason" : "Choice Privileges Select Mastercard earns 5x points on grocery. At 0.6¢ each, that's 3% per dollar, the most in your wallet.",
+        "rateDisplay" : "1.8%",
+        "reason" : "Ink Business Preferred Credit Card earns 1x points on everyday purchases. At 1.8¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
         "tieNote" : null,
-        "valuationBasis" : "Choice Privileges · 0.6¢ travel value",
-        "valueCaption" : "5x points · value per $1",
-        "valueMath" : "5x points × 0.6¢ = 3.0¢ per $1",
-        "valueMathShort" : "5x pts × 0.6¢"
+        "valuationBasis" : "Chase Ultimate Rewards · 1.8¢ travel value",
+        "valueCaption" : "1x points · value per $1",
+        "valueMath" : "1x points × 1.8¢ = 1.8¢ per $1",
+        "valueMathShort" : "1x pts × 1.8¢"
       },
       "subKey" : "in_store",
       "wallet" : 38
@@ -88678,20 +88679,20 @@
       "wallet" : 39
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
       "mode" : "cash",
       "result" : {
         "breakdownLines" : [
-          "Rate on grocery: 1x points → 1%"
+          "Base rate: 1x points → 1%"
         ],
         "cardId" : "amex_green",
         "loggableRate" : 1,
         "portalNote" : null,
         "rateDisplay" : "1%",
-        "reason" : "American Express Classic Green Card earns the most for grocery: 1% per dollar.",
+        "reason" : "American Express Classic Green Card earns the most for everyday purchases: 1% per dollar.",
         "subcategoryBreakdown" : [
 
         ],
@@ -89511,7 +89512,7 @@
       "wallet" : 39
     },
     {
-      "category" : "grocery",
+      "category" : "general",
       "caveat" : null,
       "directoryId" : "instacart",
       "merchant" : "Instacart",
@@ -89525,7 +89526,7 @@
         "loggableRate" : 1.8,
         "portalNote" : null,
         "rateDisplay" : "1.8%",
-        "reason" : "American Express Classic Green Card earns 1x points on grocery. At 1.8¢ each, that's 1.8% per dollar, the most in your wallet.",
+        "reason" : "American Express Classic Green Card earns 1x points on everyday purchases. At 1.8¢ each, that's 1.8% per dollar, the most in your wallet.",
         "subcategoryBreakdown" : [
 
         ],
